@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cham Services</title>
+<style>
+body {
+  font-family: "Tahoma", sans-serif;
+  margin: 0;
+  background: #f4f6f9;
+  color: #333;
+}
+header {
+  background: #0d6efd;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+nav {
+  background: #fff;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+nav a {
+  margin: 0 15px;
+  color: #0d6efd;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: #0047b3;
+}
+.container {
+  width: 85%;
+  margin: 20px auto;
+}
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+h2 {
+  color: #0d6efd;
+}
+ul {
+  line-height: 1.8;
+}
+button {
+  background: #0d6efd;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+button:hover {
+  background: #0047b3;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0d6efd;
+  color: white;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+/* زر واتساب ثابت */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  text-decoration: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Cham Services</h1>
+  <p>خدمات احترافية في الكتابة وأعمال السكرتارية عن بعد</p>
+</header>
+
+<nav>
+  <a href="#about">من أنا</a>
+  <a href="#services">الخدمات</a>
+  <a href="#whyme">لماذا تختارني؟</a>
+  <a href="#pricing">الأسعار</a>
+  <a href="#testimonials">آراء العملاء</a>
+  <a href="#contact">اتصل بي</a>
+</nav>
+
+<div class="container">
+  <div id="about" class="card">
+    <h2>من أنا</h2>
+    <p>أنا <strong>Cham</strong>، مؤسسة <strong>Cham Services</strong>. أقدم حلول كتابة و سكرتارية عن بعد تساعد الأفراد والشركات على تنظيم أعمالهم بكفاءة واحترافية.</p>
+  </div>
+
+  <div id="services" class="card">
+    <h2>الخدمات</h2>
+    <ul>
+      <li>كتابة وتنسيق المستندات الرسمية.</li>
+      <li>إدارة البريد الإلكتروني وجدولة المواعيد.</li>
+      <li>إدخال البيانات وتنظيم الملفات.</li>
+      <li>تحرير مقالات ونصوص تسويقية.</li>
+    </ul>
+  </div>
+
+  <div id="whyme" class="card">
+    <h2>لماذا تختارني؟</h2>
+    <ul>
+      <li>سرعة في إنجاز المهام.</li>
+      <li>دقة واحترافية في العمل.</li>
+      <li>التزام بالسرية والخصوصية.</li>
+      <li>أسعار مرنة ومناسبة.</li>
+    </ul>
+  </div>
+
+  <div id="pricing" class="card">
+    <h2>الأسعار</h2>
+    <ul>
+      <li>إعداد ملفات Excel : ابتداءً من 1000 دج</li>
+      <li>تحضير عرض تقديمي : ابتداءً من 1500 دج</li>
+      <li>كتابة و إدخال بيانات Word : ابتداءً من 100 دج للمقال</li>
+    </ul>
+    <p>✨ الأسعار مرنة وتتناسب مع الخدمة المطلوبة. تواصل للحصول على عرض خاص.</p>
+  </div>
+
+  <div id="testimonials" class="card">
+    <h2>آراء العملاء</h2>
+    <p>"خدمة ممتازة، سريعة واحترافية. أنصح بها بشدة!" – عميل سعيد 😊</p>
+    <p>"تنظيم رائع ومرونة كبيرة، شكراً Cham Services!" – عميلة راضية 🌟</p>
+  </div>
+
+  <div id="contact" class="card">
+    <h2>اتصل بي</h2>
+    <p><strong>📧 Email:</strong> chamserv89@gmail.com</p>
+    <p><strong>📱 WhatsApp:</strong> 0542759632</p>
+    <form>
+      <label>الاسم</label>
+      <input type="text" placeholder="اكتب اسمك" required>
+      <label>البريد الإلكتروني</label>
+      <input type="email" placeholder="you@example.com" required>
+      <label>الرسالة</label>
+      <textarea rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+      <br><br>
+      <button type="submit">إرسال</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 Cham Services - جميع الحقوق محفوظة</p>
+</footer>
+
+<!-- زر واتساب ثابت -->
+<a href="https://wa.me/213542759632" class="whatsapp-float" target="_blank">💬</a>
+
+</body>
+</html>
